@@ -1,0 +1,73 @@
+body, html {
+  height: 100%;
+  font-family: 'Montserrat', sans-serif;
+  background-color: #050508;
+}
+
+.navbar-custom {
+  min-height: 60px;
+  padding-left: 8%;
+  padding-right: 8%;
+}
+
+.navbar-custom .nav-link {
+  font-size: 13px;
+  font-weight: 500;
+  padding: 0 14px !important;
+  transition: opacity 0.2s ease;
+}
+
+.navbar-custom .nav-link:hover {
+  opacity: 0.75;
+}
+
+.hero-section {
+  height: calc(100vh - 60px);
+  background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl9HuIMZLm9GRQZsqwWP9dS9kmfV7pQtzDXnbHvIQZfQ&s=10');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.content-box {
+  width: 390px;
+  max-width: calc(100% - 40px);
+  bottom: 45px;
+  right: 45px;
+  padding: 45px 40px 35px 40px;
+}
+
+.content-box h1 {
+  font-family: 'Courier Prime', monospace;
+  font-size: 27px;
+  letter-spacing: 0.5px;
+}
+
+.content-box p {
+  font-size: 13.5px;
+  color: #e0e0e0;
+}
+
+.btn-custom {
+  background-color: #4f94cd;
+  border-color: #4f94cd;
+  color: #ffffff;
+  font-size: 11.5px;
+  font-weight: 500;
+  padding: 7px 14px;
+  border-radius: 3px;
+}
+
+.btn-custom:hover {
+  background-color: #3d7eb5;
+  border-color: #3d7eb5;
+  color: #ffffff;
+}
+
+@media (max-width: 768px) {
+  .content-box {
+    bottom: 20px;
+    right: 20px;
+    padding: 30px 25px;
+  }
+}

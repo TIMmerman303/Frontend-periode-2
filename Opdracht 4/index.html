@@ -1,0 +1,61 @@
+html
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bootstrap Website Layout</title>
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com/css2?family=Courier+Prime:wght@700&family=Montserrat:wght@400;500&display=swap" rel="stylesheet">
+
+</head>
+<body class="text-white">
+
+  <nav class="navbar navbar-expand-md navbar-dark bg-black navbar-custom">
+    <div class="container-fluid px-0">
+      
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Menu openen">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNavbar">
+        <ul class="navbar-nav me-auto mb-2 mb-md-0">
+          <li class="nav-item">
+            <a class="nav-link text-white ps-md-0" href="#">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white" href="#">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white" href="#">Service</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white" href="#">Contact</a>
+          </li>
+        </ul>
+
+        <div class="d-flex align-items-center mt-2 mt-md-0">
+          <a class="nav-link text-white" href="#">Login</a>
+          <span class="text-secondary mx-1">|</span>
+          <a class="nav-link text-white pe-md-0" href="#">Register</a>
+        </div>
+      </div>
+
+    </div>
+  </nav>
+
+  <main class="hero-section position-relative w-100">
+    <div class="content-box position-absolute bg-black text-end">
+      <h1 class="fw-bold mb-4">Lorem Ipsum</h1>
+      <p class="mb-4">Dolor sit amet</p>
+      <a href="#" class="btn btn-custom">Read more</a>
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
