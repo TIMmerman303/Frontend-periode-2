@@ -1,0 +1,13 @@
+.hero {
+  min-height: 100dvh;
+  background-color: #1a1a1a;
+  background-image: url("img/image.frontend.jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.hero-card {
+  max-width: 500px;
+  padding: 2rem;
+}
